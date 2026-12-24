@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./kenan_baku_ascii_f1_v9.svg" alt="Animated ASCII Formula racing banner" width="100%" />
+  <img src="./banner.svg" alt="Animated ASCII Formula racing banner" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Kenan! / Merhaba, ben Kenan!</h1>
