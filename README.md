@@ -35,7 +35,7 @@ IBBTech #9232 takımında çaylak (rookie) takım üyesiyim. Tasarım ve Elektro
 
 ## 🚀 Featured Project | Öne Çıkan Proje
 
-- **FoggyLands** — An independent software/game project in development. More details will be added as the project becomes ready to share.
+- **FoggyLands** — An independent game project in development. You can visit GitHub page via pinned repositories.
 
 ---
 
