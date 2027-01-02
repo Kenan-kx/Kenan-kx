@@ -36,6 +36,7 @@ IBBTech #9232 takımında çaylak (rookie) takım üyesiyim. Tasarım ve Elektro
 ## 🚀 Featured Project | Öne Çıkan Proje
 
 - **FoggyLands** — An independent game project in development. You can visit GitHub page via pinned repositories.
+- **Ludvane** - A game-logic programming language with a Python compiler and Unity integration.
 
 ---
 
